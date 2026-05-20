@@ -1,0 +1,30 @@
+# Secrets
+.env
+*.key
+*api_key*
+.anthropic_key
+
+# Local state (don't expose your bankroll history publicly)
+state.json
+*.state.json
+
+# Bundles (large binary files — push to release artifacts or LFS instead)
+*.pkl
+*.joblib
+bundle.pkl
+models/
+
+# Build/cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Logs
+*.log
+cron.log
+
+# OS
+.DS_Store
+Thumbs.db
